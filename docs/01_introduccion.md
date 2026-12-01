@@ -45,3 +45,4 @@ Diseñar e implementar un sistema automatizado de monitorización continua del n
 | Vecinos y propietarios cercanos al cauce | Usuarios afectados directamente por posibles crecidas | Recibir avisos inmediatos en su teléfono móvil sin depender de conexión a Internet |
 | Agricultores y ganaderos de la zona | Usuarios con bienes y animales en zonas inundables | Contar con margen de tiempo suficiente para poner a salvo ganado y maquinaria |
 | Administrador de sistemas (ASIR) | Responsable técnico del diseño, despliegue y mantenimiento | Asegurar la estabilidad, seguridad, monitorización y continuidad del servicio |
+| Confederación Hidrográfica | Organismo regulador de la cuenca fluvial | Supervisar el cumplimiento normativo y recibir datos hidrológicos |
