@@ -1,7 +1,5 @@
 # 1. Introducción
 
-# 1. Introducción
-
 ## 1.1. Título del reto
 
 **Sistema de alerta temprana de crecidas fluviales**
